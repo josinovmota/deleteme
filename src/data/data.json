@@ -1,0 +1,16 @@
+{
+  "produtos": [
+    {
+      "nome": "Arroz",
+      "preco": 30.0
+    },
+    {
+      "nome": "Feijao",
+      "preco": 40.0
+    },
+    {
+      "nome": "Macarrao",
+      "preco": 1000.0
+    }
+  ]
+}
